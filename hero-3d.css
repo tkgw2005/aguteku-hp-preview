@@ -1,0 +1,97 @@
+.hero-town-fallback,
+.hero-town-poster,
+.hero-town-scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-town-fallback,
+.hero-town-poster {
+  background-position: center;
+  background-size: cover;
+}
+
+.hero-town-fallback {
+  background-image: url("assets/hero-higgsfield-20261112/hero-b-redraw_1600.jpg");
+}
+
+@media (min-width: 1601px), (min-width: 901px) and (min-resolution: 2dppx) {
+  .hero-town-fallback {
+    background-image: url("assets/hero-higgsfield-20261112/hero-b-redraw.jpg");
+  }
+}
+
+.hero-town-poster {
+  display: none;
+}
+
+.hero-town-scene {
+  opacity: 0;
+  transition: opacity .36s ease;
+}
+
+.hero-town[data-render="webgl"] .hero-town-scene {
+  opacity: 1;
+}
+
+.hero-town .copy-line,
+.hero-town .lockup-mark,
+.hero-town .lockup-rule,
+.hero-town .hero-translation,
+.hero-town .hero-actions,
+.hero-town .hero-light::before {
+  animation: none;
+}
+
+.hero-town-motion {
+  position: absolute;
+  right: var(--edge);
+  bottom: max(24px, env(safe-area-inset-bottom));
+  z-index: 2;
+  min-width: 116px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid #ffffff8c;
+  background: #062b22ee;
+  color: #fff;
+  font: 400 12px/1.4 var(--sans);
+  letter-spacing: .06em;
+  cursor: pointer;
+}
+
+.hero-town-motion:hover {
+  background: #103e30;
+}
+
+.hero-town-motion:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
+@media (max-width: 900px), (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .hero-town-fallback,
+  .hero-town-scene,
+  .hero-town-motion {
+    display: none;
+  }
+
+  .hero-town-poster {
+    display: block;
+    background-image: url("assets/hero-3d/town.webp");
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-town-poster {
+    inset: auto 0 0;
+    height: min(57%, 525px);
+    mask-image: linear-gradient(transparent, #000 23%);
+    background-image: url("assets/hero-3d/town-portrait.webp");
+  }
+
+  .hero-town .hero-art::after {
+    background: linear-gradient(180deg, #031d1780 0%, transparent 68%);
+  }
+}
