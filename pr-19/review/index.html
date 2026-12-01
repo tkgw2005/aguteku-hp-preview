@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>AGU-55 ヒーロー確認</title>
+<style>
+:root{--bg:#f6f7f5;--ink:#2b2f2d;--sub:#5d6461;--line:#d9ddd9}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161a18;--ink:#e6ebe8;--sub:#a7b0ab;--line:#333a37}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 system-ui,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:22px;font-weight:500}h2{font-size:17px;font-weight:500;margin-top:40px;border-top:1px solid var(--line);padding-top:16px}
+p,li{color:var(--sub)}a{color:inherit}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+figure{margin:0}figure img,figure video{width:100%;height:auto;display:block;border:1px solid var(--line)}
+figcaption{font-size:13px;color:var(--sub);margin-top:4px}
+</style></head><body><main>
+<h1>TOPヒーロー（AGU-55 / PR #19）の確認用</h1>
+<p>新井さんの Blender 元データをもとに書き出し直した版です。動いている TOP は <a href="../index.html">pr-19/index.html</a> で見られます。</p>
+
+<h2>白い線のちらつき（ループの塔を2倍に拡大）</h2>
+<div class="g">
+<figure><video src="lines-before-zoom.mp4" autoplay muted loop playsinline controls></video><figcaption>前（線が点線のように途切れてチカチカする）</figcaption></figure>
+<figure><video src="lines-after-zoom.mp4" autoplay muted loop playsinline controls></video><figcaption>後（Line Art。途切れない）</figcaption></figure>
+</div>
+
+<h2>1コマ目（動画の前に出す絵）</h2>
+<div class="g">
+<figure><img src="before-first.jpg" alt="前の1コマ目"><figcaption>前（地面だけ）</figcaption></figure>
+<figure><img src="frame-0001.jpg" alt="後の1コマ目"><figcaption>後（町と組み上がり途中の建物）</figcaption></figure>
+</div>
+
+<h2>組み上がりの最後（動きを減らす設定で出す絵）</h2>
+<div class="g">
+<figure><img src="before-last.jpg" alt="前の最後のコマ"><figcaption>前</figcaption></figure>
+<figure><img src="frame-0132.jpg" alt="後の最後のコマ"><figcaption>後（山・空・線）</figcaption></figure>
+</div>
+
+<h2>途中とループ・雲の影</h2>
+<div class="g">
+<figure><img src="frame-0060.jpg" alt="60コマ目"><figcaption>60コマ目（組み上がりの途中。カメラはゆっくり寄るだけ）</figcaption></figure>
+<figure><img src="frame-0260.jpg" alt="260コマ目"><figcaption>260コマ目（ループの途中）</figcaption></figure>
+<figure><img src="cloud-shadow-f230.jpg" alt="雲の影"><figcaption>230コマ目の右半分を拡大（雲の影は淡く、縁がぼける）</figcaption></figure>
+</div>
+
+<h2>TOP の画面（文字の読みやすさ）</h2>
+<div class="g">
+<figure><img src="top-1440.jpg" alt="PC 1440px"><figcaption>PC 1440px</figcaption></figure>
+<figure><img src="top-1135.jpg" alt="1135px"><figcaption>1135×637</figcaption></figure>
+<figure><img src="top-375.jpg" alt="スマホ 375px"><figcaption>スマホ 375px</figcaption></figure>
+</div>
+</main></body></html>
