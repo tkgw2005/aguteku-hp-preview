@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>AGU-55 遠くの畑の比べ</title>
+<style>
+:root{--bg:#f6f7f5;--ink:#2b2f2d;--sub:#5d6461;--line:#d9ddd9}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161a18;--ink:#e6ebe8;--sub:#a7b0ab;--line:#333a37}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.75 system-ui,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:24px 16px 80px}
+h1{font-size:22px;font-weight:500}h2{font-size:18px;font-weight:500;margin-top:44px;border-top:1px solid var(--line);padding-top:16px;scroll-margin-top:12px}
+p,li{color:var(--sub)}a{color:inherit}
+nav ul{display:flex;flex-wrap:wrap;gap:6px 18px;padding:0;list-style:none}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}
+figure{margin:0}figure img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+figcaption{font-size:13px;color:var(--sub);margin-top:4px}
+</style></head><body><main>
+<h1>TOPヒーロー（PR #20）：遠くの畑の比べ</h1>
+<p>どの絵も、空 b（実写を落ち着かせる）・建物 a・青い梁 a と、直したこと（人・道路・構造）を全部入れてあります。違うのは遠くの畑だけです。画像は組み上がりの最後のコマ（132コマ目）。<strong>本番の動画は、畑の案が決まってから書き出します。</strong></p>
+<nav><ul>
+<li><a href="#b">b（前回の案）</a></li>
+<li><a href="#c1">c1：境をなじませる・手前はいまのまま</a></li>
+<li><a href="#c2">c2：境をなじませる・手前を少し濃く</a></li>
+</ul></nav>
+<p>前回の b で境が目立っていたのは、模様の違いより明るさの段差のためでした。手前の無地の地面（一辺520の正方形）には霞がなく、その外の遠くの地面には低い所ほど霞がかかる設定（高さ0で18%）があり、正方形の縁で急に明るくなっていました。c1・c2 では、縁のすぐ外を手前の地面と同じ色にし、中心からの距離 280〜650 で遠くの模様と霞へなだらかに移します。</p>
+
+<h2 id="b">b（前回の案）：遠くの畑の色の差を抑え、手前の緑に寄せただけ</h2>
+<div class="g">
+<figure><img src="edge-fb.jpg" alt=""><figcaption>境の部分（左上を切り出し）。濃い地面と明るい遠くの間に横の線が出る</figcaption></figure>
+<figure><img src="full-fb.jpg" alt=""><figcaption>全体</figcaption></figure>
+</div>
+
+<h2 id="c1">c1：b ＋ 境をグラデーションでなじませる（手前の畑はいまのまま）</h2>
+<div class="g">
+<figure><img src="edge-fg.jpg" alt=""><figcaption>境の部分。線が消え、手前の濃い緑から遠くの模様へなだらかに移る</figcaption></figure>
+<figure><img src="full-fg.jpg" alt=""><figcaption>全体</figcaption></figure>
+</div>
+
+<h2 id="c2">c2：c1 ＋ 手前の畑を少し濃く（明るさ0.86倍・彩度1.1倍。道・庭・コンクリートは変えない）</h2>
+<div class="g">
+<figure><img src="edge-fgd.jpg" alt=""><figcaption>境の部分。手前が締まり、遠くとの奥行きの差が強まる</figcaption></figure>
+<figure><img src="full-fgd.jpg" alt=""><figcaption>全体</figcaption></figure>
+</div>
+<p>地形：「地理院タイル（標高タイル）」（国土地理院）を加工して作成。空：Poly Haven「Kloofendal 48d Partly Cloudy (Pure Sky)」（CC0）。</p>
+</main></body></html>
