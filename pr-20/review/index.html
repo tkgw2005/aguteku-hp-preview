@@ -13,19 +13,18 @@ p,li{color:var(--sub)}a{color:inherit}
 .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
 figure{margin:0}figure img,figure video{width:100%;height:auto;display:block;border:1px solid var(--line)}
 figcaption{font-size:13px;color:var(--sub);margin-top:4px}
-code{font-size:13px}
 </style></head><body><main>
 <h1>TOPヒーロー：背景をリアルに・ループを大きく（PR #20）の確認用</h1>
-<p>新井さんの差分（背景・ループ）を、PR #19 の版に入れて書き出した静止画です。<strong>まだ静止画の段階です</strong>。本番の動画は、このページで見え方を確かめてから書き出します。TOP の画面の画像は、静止画を動画の代わりに置いて撮ったものです。</p>
+<p>新井さんの差分（背景・ループ）を PR #19 の版に入れて、組み上がりとループを書き出し直しました。動いている TOP は <a href="../index.html">pr-20/index.html</a> で見られます（組み上がり約5.5秒のあと、16秒のループ）。</p>
 
 <h2>1. 筑波山の位置と大きさ（文字にかかりすぎないか）</h2>
 <div class="g">
-<figure><img src="top-0132-1440.jpg" alt="PC 1440px"><figcaption>PC 1440px（組み上がりの最後のコマ）</figcaption></figure>
-<figure><img src="top-0132-1135.jpg" alt="1135px"><figcaption>1135×637</figcaption></figure>
-<figure><img src="top-0132-375.jpg" alt="スマホ 375px"><figcaption>スマホ 375px</figcaption></figure>
-<figure><img src="top-0325-1440.jpg" alt="ループで最も回り込んだ所"><figcaption>ループで最も回り込んだ所（9度・少し寄る）。筑波山が塔の方へ寄る</figcaption></figure>
-<figure><img src="top-0001-1440.jpg" alt="1コマ目"><figcaption>1コマ目（動画の前に出す絵）</figcaption></figure>
+<figure><img src="top-1440.jpg" alt="PC 1440px"><figcaption>PC 1440px</figcaption></figure>
+<figure><img src="top-1135.jpg" alt="1135px"><figcaption>1135×637</figcaption></figure>
+<figure><img src="top-375.jpg" alt="スマホ 375px"><figcaption>スマホ 375px</figcaption></figure>
+<figure><img src="top-0325-1440.jpg" alt="ループで最も回り込んだ所"><figcaption>ループで最も回り込んだ所（9度・少し寄る）を TOP に置いた画面。筑波山が塔の方へ寄る</figcaption></figure>
 </div>
+<p>TOP の画面は動画の途中のコマで撮ったものです。</p>
 
 <h2>2. 実写の空の明るさと色（SKY_VAL = 1.25・彩度 0.4・色味 #dcebe1）</h2>
 <div class="g">
@@ -33,19 +32,19 @@ code{font-size:13px}
 <figure><img src="pr19-0132.jpg" alt="PR #19 の版"><figcaption>比べる：PR #19 の版（計算で作った山3列とグラデーションの空）</figcaption></figure>
 </div>
 
-<h2>3. 完成後のループのカメラの動き（16秒）</h2>
+<h2>3. 組み上がりとループの静止画</h2>
 <div class="g">
-<figure><video src="loop-camera-preview.mp4" autoplay muted loop playsinline controls></video><figcaption>動きの確認用の簡易版（960×540、4コマおきなので少しカクカクする）。横に9度回り込みながら少し寄り、高さが2回ゆっくり上下する</figcaption></figure>
-</div>
-
-<h2>4. 組み上がりとループの静止画</h2>
-<div class="g">
-<figure><img src="new-0001.jpg" alt="1"><figcaption>1コマ目</figcaption></figure>
+<figure><img src="new-0001.jpg" alt="1"><figcaption>1コマ目（動画の前に出す絵）</figcaption></figure>
 <figure><img src="new-0060.jpg" alt="60"><figcaption>60コマ目（組み上がりの途中）</figcaption></figure>
 <figure><img src="new-0132.jpg" alt="132"><figcaption>132コマ目（組み上がりの最後＝ループの始まり）</figcaption></figure>
 <figure><img src="new-0229.jpg" alt="229"><figcaption>229コマ目（ループの1/4。高さが最も上がった所）</figcaption></figure>
 <figure><img src="new-0325.jpg" alt="325"><figcaption>325コマ目（ループの半分。最も回り込んで寄った所）</figcaption></figure>
 <figure><img src="new-0421.jpg" alt="421"><figcaption>421コマ目（ループの3/4）</figcaption></figure>
 </div>
-<p>地形：国土地理院の標高タイル（地理院タイル）を加工して作成。空：Poly Haven「Kloofendal 48d Partly Cloudy (Pure Sky)」（CC0）。</p>
+
+<h2>4. ループのつなぎ目（16秒ごと）</h2>
+<div class="g">
+<figure><img src="loop-seam-road.jpg" alt="つなぎ目"><figcaption>左：ループの最後のコマ、右：最初のコマ（画面左下、mp4 から取り出したもの）。車の位置・形・色がそろう</figcaption></figure>
+</div>
+<p>地形：「地理院タイル（標高タイル）」（国土地理院）を加工して作成。空：Poly Haven「Kloofendal 48d Partly Cloudy (Pure Sky)」（CC0）。</p>
 </main></body></html>
